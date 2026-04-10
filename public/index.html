@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kasaneinsane, Now on the Web!</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-color: #000000;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 48px; /* bigger */
+      color: #ff4fd8;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 25px;
+      color: #00ff66;
+      font-size: 14px;
+    }
+
+    .player {
+      background: #111;
+      padding: 20px;
+      border-radius: 16px;
+      width: 320px;
+      border: 3px solid #ff4fd8;
+    }
+
+    .cover {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      border: 3px solid #00ff66;
+      background: #222;
+    }
+
+    .title {
+      font-size: 16px;
+      margin-bottom: 8px;
+      color: #ff4fd8;
+    }
+
+    .song-text {
+      font-size: 14px;
+      margin-bottom: 12px;
+      color: #00ff66;
+      font-style: italic;
+    }
+
+    audio {
+      width: 100%;
+      filter: invert(1);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Welcome to Kasaneinsane.com</h1>
+  <p>A work in progress, not all redirects will work!</p>
+
+  <div class="player">
+
+    <img src="/images/cat.jpg" class="cover" alt="Album Art">
+
+    <div class="title">Cat inside the box</div>
+    <div class="song-text">here’s a song of mine!</div>
+
+    <audio controls>
+      <source src="/audio/cat2.mp3" type="audio/mpeg">
+    </audio>
+
+  </div>
+<!-- Navigation Tabs -->
+<nav style="margin-top: 30px; display: flex; gap: 20px; justify-content: center;">
+  <a href="https://github.com/Kasaneinsane" target="_blank" style="text-decoration:none; color:#ff4fd8; font-weight:bold; font-size:16px;">Github</a>
+  <a href="/about.html" style="text-decoration:none; color:#00ff66; font-weight:bold; font-size:16px;">About Me</a>
+  <a href="/projects.html" style="text-decoration:none; color:#ff4fd8; font-weight:bold; font-size:16px;">Projects</a>
+  <a href="/cats.html" style="text-decoration:none; color:#00ff66; font-weight:bold; font-size:16px;">Cats</a>
+</nav>
+</body>
+<!-- Trademark Footer -->
+<footer style="text-align:center; padding:20px 0; font-size:14px; color:#555; background-color:#000000;">
+  &copy; 2026 Kasaneinsane Logistics.
+</footer>
+</html>
